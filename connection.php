@@ -2,7 +2,7 @@
  $host="localhost";        //Dynamicall typed
  $user="root";
  $password="";
- $database="";
+ $database="testing";
 
     $con = mysqli_connect($host,$user,$password,$database);
 
@@ -10,6 +10,7 @@
         {
             echo " Not connected";
         }
+        
 
 
 ?>
